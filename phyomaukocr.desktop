@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=phyomaukocr
+Exec=AppRun
+Icon=phyomaukocr
+Categories=Office;Utility;
+Terminal=false
